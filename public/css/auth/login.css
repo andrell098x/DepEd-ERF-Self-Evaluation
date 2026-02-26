@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #F2F4F7;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    background: #FFFFFF;
+    width: 360px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    text-align: center;
+    color: #003A8F; /* DepEd Blue */
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #374151;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #374151;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #D1D5DB;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #003A8F;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 10px;
+    background-color: #C62828; /* DepEd Red */
+    color: #FFFFFF;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    background-color: #A61B1B;
+}
+.register-link {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.register-link a {
+    color: #003A8F;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+.alert {
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.alert-success {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    text-align: center;
+}
+.alert-success strong {
+    font-weight: 600;
+}
